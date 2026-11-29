@@ -3,8 +3,8 @@ Contributors: karasunouta
 Donate link: https://karasunouta.com
 Tags: admin menu, admin menu folder, submenu folder, menu organizer, menu editor
 Requires at least: 6.4
-Tested up to: 7.1
-Stable tag: 1.5.2.1
+Tested up to: 7.2
+Stable tag: 1.5.3
 Requires PHP: 8.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -82,6 +82,9 @@ When delivering WordPress sites to clients, third-party plugin menus can easily 
 5. Preserved submenu functionality — opening a stored plugin (such as LightStart) displays its screen and seamlessly reveals all of its native child items (e.g., "LightStart > About us") in the sidebar.
 
 == Changelog ==
+
+= 1.5.3 =
+* Compatibility: Verified compatibility with WordPress 7.2.
 
 = 1.5.2.1 =
 * Docs: Expand Pro version comparison and add official store links.
